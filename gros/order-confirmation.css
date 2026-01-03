@@ -1,0 +1,345 @@
+/* Order Header */
+.order-header {
+    background-color: #2ecc40;
+    padding: 25px 50px;
+}
+
+.order-info-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.order-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-label {
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.info-value {
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.download-invoice-btn {
+    background-color: white;
+    color: #333;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.download-invoice-btn:hover {
+    background-color: #f0f0f0;
+}
+
+/* Confirmation Page */
+.confirmation-page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Order Items */
+.order-items {
+    margin-bottom: 30px;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background-color: white;
+}
+
+.item-image {
+    width: 80px;
+    height: 80px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.item-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.item-details {
+    flex: 1;
+    margin-left: 30px;
+}
+
+.item-details h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.item-date {
+    margin-right: 40px;
+}
+
+.item-date span {
+    font-size: 14px;
+    color: #666;
+}
+
+.item-price span {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+}
+
+/* Price Breakdown */
+.price-breakdown {
+    margin-bottom: 30px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.price-row.shipping,
+.price-row.taxes,
+.price-row.discount {
+    background-color: #2ecc40;
+    color: white;
+}
+
+.price-row.shipping span,
+.price-row.taxes span,
+.price-row.discount span {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.price-row.total {
+    background-color: transparent;
+    padding: 15px 20px;
+}
+
+.price-row.total span:first-child {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.price-row.total span:last-child {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+}
+
+/* Track Order Button */
+.track-order-section {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.track-order-btn {
+    background-color: #2ecc40;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.track-order-btn:hover {
+    background-color: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .order-header {
+        padding: 20px 30px;
+    }
+
+    .order-info-row {
+        justify-content: flex-start;
+        gap: 25px;
+    }
+
+    .order-info-item {
+        min-width: 120px;
+    }
+}
+
+@media (max-width: 768px) {
+    .order-header {
+        padding: 20px;
+    }
+
+    .order-info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .download-invoice-btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .confirmation-page {
+        padding: 20px 15px;
+    }
+
+    .order-item {
+        flex-wrap: wrap;
+        gap: 10px;
+        position: relative;
+    }
+
+    .item-image {
+        width: 70px;
+        height: 70px;
+    }
+
+    .item-details {
+        margin-left: 15px;
+        flex: 1;
+        min-width: 150px;
+    }
+
+    .item-date {
+        margin-right: 0;
+        width: 100%;
+        padding-left: 85px;
+    }
+
+    .item-price {
+        position: absolute;
+        right: 20px;
+        top: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .order-header {
+        padding: 15px;
+    }
+
+    .info-label {
+        font-size: 12px;
+    }
+
+    .info-value {
+        font-size: 14px;
+    }
+
+    .download-invoice-btn {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+
+    .confirmation-page {
+        padding: 15px 10px;
+    }
+
+    .order-item {
+        padding: 15px;
+    }
+
+    .item-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .item-details h3 {
+        font-size: 14px;
+    }
+
+    .item-date span {
+        font-size: 12px;
+    }
+
+    .item-price span {
+        font-size: 16px;
+    }
+
+    .item-date {
+        padding-left: 75px;
+    }
+
+    .price-row {
+        padding: 12px 15px;
+    }
+
+    .price-row.shipping span,
+    .price-row.taxes span,
+    .price-row.discount span {
+        font-size: 13px;
+    }
+
+    .price-row.total span:first-child {
+        font-size: 14px;
+    }
+
+    .price-row.total span:last-child {
+        font-size: 16px;
+    }
+
+    .track-order-btn {
+        padding: 10px 30px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 360px) {
+    .item-image {
+        width: 50px;
+        height: 50px;
+    }
+
+    .item-details h3 {
+        font-size: 13px;
+    }
+
+    .item-date {
+        padding-left: 65px;
+    }
+
+    .price-row {
+        padding: 10px 12px;
+    }
+
+    .price-row.shipping span,
+    .price-row.taxes span,
+    .price-row.discount span {
+        font-size: 12px;
+    }
+}

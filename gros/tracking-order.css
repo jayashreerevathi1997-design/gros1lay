@@ -1,0 +1,359 @@
+/* Tracking Order Page Styles */
+
+/* Header Icons */
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-icons .profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.header-icons .icon-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--black);
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+.header-icons .icon-btn:hover {
+    color: var(--primary-green);
+}
+
+/* Profile Dropdown */
+.profile-dropdown {
+    position: relative;
+}
+
+.account-menu {
+    display: none;
+    position: absolute;
+    top: 50px;
+    left: -60px;
+    background-color: var(--white);
+    border: 2px solid var(--primary-green);
+    border-radius: 10px;
+    padding: 15px 20px;
+    min-width: 180px;
+    z-index: 1000;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.account-menu.show {
+    display: block;
+}
+
+.account-menu h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--primary-green);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.account-menu ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.account-menu ul li a {
+    color: var(--black);
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 0.3s;
+    display: block;
+    padding: 3px 0;
+}
+
+.account-menu ul li a:hover {
+    color: var(--primary-green);
+}
+
+/* Tracking Page Layout */
+.tracking-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+}
+
+.page-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--black);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Order Status Section */
+.order-status-section {
+    margin-bottom: 40px;
+}
+
+.status-label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--black);
+    margin-bottom: 10px;
+}
+
+.order-id {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--black);
+    margin-bottom: 25px;
+}
+
+/* Progress Tracker */
+.progress-tracker {
+    background-color: var(--primary-green);
+    border-radius: 15px;
+    padding: 40px 30px;
+}
+
+.progress-steps {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 0 0 auto;
+    min-width: 100px;
+}
+
+.step-icon {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.step.completed .step-icon {
+    background-color: #c5e1a5;
+    border-radius: 5px;
+    color: var(--primary-green);
+}
+
+.step.completed .step-icon i {
+    font-size: 1rem;
+}
+
+.step-box {
+    width: 20px;
+    height: 20px;
+    background-color: #c5e1a5;
+    border-radius: 3px;
+}
+
+.step-circle {
+    width: 15px;
+    height: 15px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+}
+
+.step-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.step-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.step-date {
+    font-size: 0.75rem;
+    color: var(--white);
+}
+
+.step-time {
+    font-size: 0.75rem;
+    color: var(--white);
+}
+
+.step-expected {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-style: italic;
+}
+
+/* Progress Lines */
+.progress-line {
+    flex: 1;
+    height: 3px;
+    background-color: rgba(255, 255, 255, 0.4);
+    margin-top: 13px;
+    min-width: 30px;
+}
+
+.progress-line.completed {
+    background-color: #c5e1a5;
+}
+
+/* Order Items */
+.order-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    gap: 30px;
+}
+
+.item-image {
+    width: 100px;
+    height: 80px;
+    flex-shrink: 0;
+    padding-right: 20px;
+    border-right: 2px solid var(--primary-green);
+}
+
+.item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.item-name {
+    flex: 1;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--black);
+    padding-left: 10px;
+}
+
+.item-date {
+    font-size: 0.95rem;
+    color: var(--black);
+    min-width: 130px;
+}
+
+.item-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--black);
+    min-width: 80px;
+    text-align: right;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .progress-tracker {
+        padding: 30px 15px;
+        overflow-x: auto;
+    }
+
+    .progress-steps {
+        min-width: 600px;
+    }
+
+    .step {
+        min-width: 80px;
+    }
+
+    .step-title {
+        font-size: 0.75rem;
+    }
+
+    .step-date,
+    .step-time {
+        font-size: 0.65rem;
+    }
+
+    .order-item {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .item-image {
+        width: 80px;
+        height: 60px;
+    }
+
+    .item-name {
+        flex: none;
+        width: calc(100% - 100px);
+    }
+
+    .item-date {
+        min-width: auto;
+    }
+
+    .item-price {
+        min-width: auto;
+    }
+
+    .header-icons {
+        gap: 10px;
+    }
+
+    .header-icons .profile-img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .header-icons .icon-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .tracking-page {
+        padding: 30px 15px 50px;
+    }
+
+    .page-title {
+        font-size: 1.5rem;
+    }
+
+    .order-item {
+        padding: 15px;
+    }
+
+    .item-image {
+        width: 70px;
+        height: 50px;
+    }
+
+    .item-name {
+        font-size: 0.9rem;
+    }
+
+    .item-date {
+        font-size: 0.85rem;
+    }
+
+    .item-price {
+        font-size: 1rem;
+    }
+}

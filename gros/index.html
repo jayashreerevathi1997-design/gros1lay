@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Store - Fresh & Healthy</title>
+    <link rel="stylesheet" href="gros.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="./images/Group%20452.png" alt="Logo">
+                <span>Market</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search product category">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-icons">
+                <div class="profile-dropdown">
+                    <img src="./images/istockphoto-1015771620-612x612.png" alt="Profile" class="profile-img" id="profileBtn">
+                    <div class="account-menu" id="accountMenu">
+                        <h4>My Accounts</h4>
+                        <ul>
+                            <li><a href="my-account.html">Personal Information</a></li>
+                            <li><a href="my-order.html">My order</a></li>
+                            <li><a href="tracking-order.html">Tracking order</a></li>
+                            <li><a href="password-manager.html">Password Manager</a></li>
+                            <li><a href="logout.html">Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="#" class="icon-btn"><i class="far fa-heart"></i></a>
+                <a href="cart.html" class="icon-btn"><i class="fas fa-shopping-cart"></i></a>
+                <div class="notification-dropdown">
+                    <a href="#" class="icon-btn" id="notificationBtn"><i class="far fa-bell"></i></a>
+                    <div class="notification-popup" id="notificationPopup">
+                        <button class="notification-close" id="notificationClose">&times;</button>
+                        <div class="notification-header">
+                            <h4>Order Updates</h4>
+                        </div>
+                        <ul class="notification-list">
+                            <li>"Your order has been placed successfully! We'll notify you once it's out for delivery."</li>
+                            <li>"Good news! Your groceries are on the way. Track your delivery in real time."</li>
+                            <li>"Your order has been delivered. Thank you for shopping with us!"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shopping.html">Shopping</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="enquire.html">Enquire Furniture</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Explore Fresh & Healthy</h1>
+            <h2>Convenience and Trust your way</h2>
+            <p>Your trusted online grocery store for quick, easy, and reliable shopping.<br>Freshness delivered within hours.</p>
+            <div class="hero-buttons">
+                <button class="shop-now-btn">Shop now</button>
+                <a href="enquire.html" class="enquire-link">Enquire Furniture</a>
+            </div>
+        </div>
+        <div class="rating-badge">
+            <div class="avatars">
+                <img src="./images/istockphoto-1015771620-612x612.png" alt="user">
+                <img src="./images/istockphoto-1015771620-612x612-1.png" alt="user">
+                <img src="./images/istockphoto-2114564440-612x612.png" alt="user">
+            </div>
+            <div class="rating-info">
+                <span class="rating">4.9k Ratings+</span>
+                <span class="trusted">Trusted by 10k+ customers</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us">
+        <h2>Why Choose Us!</h2>
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">
+                    <img src="./images/Group%2030670.png" alt="Fresh">
+                </div>
+                <p>Fresh & Handpicked</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <img src="./images/Group%2030671.png" alt="Delivery">
+                </div>
+                <p>Fast & Reliable Delivery</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <img src="./images/Group%2030672.png" alt="Prices">
+                </div>
+                <p>Affordable Prices</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <img src="./images/Group%2030673.png" alt="Variety">
+                </div>
+                <p>Wide Variety</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <img src="./images/Group%2030674.png" alt="Trust">
+                </div>
+                <p>Quality & Trust</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Categories</h2>
+        <div class="category-grid">
+            <div class="category-item">
+                <img src="./images/cabbage.png" alt="Vegetables">
+                <p>Vegetables</p>
+            </div>
+            <div class="category-item">
+                <img src="./images/banana.png" alt="Fresh fruits">
+                <p>Fresh fruits</p>
+            </div>
+            <div class="category-item">
+                <img src="./images/choc.png" alt="Milk&Eggs">
+                <p>Milk&Eggs</p>
+            </div>
+            <div class="category-item">
+                <img src="./images/Farmley-Premium-Omani-Fard-Dates.png" alt="Dry fruits">
+                <p>Dry fruits</p>
+            </div>
+            <div class="category-item">
+                <img src="./images/bhgu.png" alt="House hold">
+                <p>House hold</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section class="deals">
+        <h2>Deals flat 25% off</h2>
+        <div class="deals-grid">
+            <div class="deal-card">
+                <img src="./images/pexels-shvetsa-3962285.png" alt="Vegetables">
+                <p>Fresh vegetables have 25% OFF</p>
+                <a href="categories.html"><button class="shop-now-btn">Shop now</button></a>
+            </div>
+            <div class="deal-card">
+                <img src="./images/Frame%2030678.png" alt="Fruits">
+                <p>Fresh fruits have 25% OFF</p>
+                <a href="categories.html"><button class="shop-now-btn">Shop now</button></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <h2>Featured products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <span class="discount-badge">25%</span>
+                <span class="wishlist"><i class="far fa-heart"></i></span>
+                <img src="./images/redd.png" alt="Strawberry">
+                <div class="product-info">
+                    <div class="rating"><i class="fas fa-star"></i> 4.5</div>
+                    <h4>Fruits</h4>
+                    <p>Fresh Strawberry</p>
+                    <span class="weight">500g</span>
+                    <div class="price-row">
+                        <span class="price">$56</span>
+                        <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <span class="discount-badge">20%</span>
+                <span class="wishlist active"><i class="fas fa-heart"></i></span>
+                <img src="./images/cabbage.png" alt="Vegetables">
+                <div class="product-info">
+                    <div class="rating"><i class="fas fa-star"></i> 4.5</div>
+                    <h4>Vegetables</h4>
+                    <p>Fresh combo</p>
+                    <span class="weight">500g</span>
+                    <div class="price-row">
+                        <span class="price">$56</span>
+                        <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <span class="discount-badge">20%</span>
+                <span class="wishlist"><i class="far fa-heart"></i></span>
+                <img src="./images/istockphoto-177385867-612x612-removebg-preview.png" alt="Tomato">
+                <div class="product-info">
+                    <div class="rating"><i class="fas fa-star"></i> 4.5</div>
+                    <h4>Fruits</h4>
+                    <p>Fresh tomato</p>
+                    <span class="weight">500g</span>
+                    <div class="price-row">
+                        <span class="price">$56</span>
+                        <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>1.) Do you offer free delivery?</h3>
+                <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, we offer free standard delivery on all orders above ₹5,000. Express and scheduled delivery options are also available at checkout.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>2.) How long will it take to receive my order?</h3>
+                <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-answer">
+                <p>Delivery times vary based on your location and the product availability. Most orders are delivered within 5-10 business days. Custom-made items may take longer.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>3.) Can I return or exchange grocery after purchase?</h3>
+                <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, you can return eligible items within 7 days of delivery. Items must be unused and in original condition. Please check our Return Policy for details.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>4.) How can I contact customer support?</h3>
+                <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-answer">
+                <p>You can reach us via Live chat, email at support@furnishop.com, or call our helpline at 1800-123-4567 (Mon-Sat, 10 AM - 6 PM).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="./images/Group%20452.png" alt="Logo">
+                    <span>Market</span>
+                </div>
+                <p>Follow Us On:</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>company</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Career</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer service</h4>
+                <ul>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Track your order</a></li>
+                    <li><a href="#">Return</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Our Information</h4>
+                <ul>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">User terms&Conditions</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li>123-456-789</li>
+                    <li>example@gmail.com</li>
+                    <li>72,north street</li>
+                    <li>Mumbai-001</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2019 life market. All rights reserved.</p>
+            <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Add to cart functionality
+        document.querySelectorAll('.add-cart').forEach(btn => {
+            btn.addEventListener('click', function() {
+                window.location.href = 'cart.html';
+            });
+        });
+
+        // Wishlist toggle
+        document.querySelectorAll('.wishlist').forEach(wishlist => {
+            wishlist.addEventListener('click', function() {
+                const icon = this.querySelector('i');
+                this.classList.toggle('active');
+                if (this.classList.contains('active')) {
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                    icon.style.color = '#e74c3c';
+                } else {
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                    icon.style.color = '';
+                }
+            });
+        });
+
+        // FAQ toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                const faqItem = this.parentElement;
+                const answer = faqItem.querySelector('.faq-answer');
+                const icon = this.querySelector('.faq-toggle i');
+
+                faqItem.classList.toggle('active');
+
+                if (faqItem.classList.contains('active')) {
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    icon.classList.remove('fa-chevron-down');
+                    icon.classList.add('fa-chevron-up');
+                } else {
+                    answer.style.maxHeight = '0';
+                    icon.classList.remove('fa-chevron-up');
+                    icon.classList.add('fa-chevron-down');
+                }
+            });
+        });
+
+        // Profile dropdown toggle
+        const profileBtn = document.getElementById('profileBtn');
+        const accountMenu = document.getElementById('accountMenu');
+
+        profileBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            accountMenu.classList.toggle('show');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!accountMenu.contains(e.target) && e.target !== profileBtn) {
+                accountMenu.classList.remove('show');
+            }
+        });
+
+        // Notification popup toggle
+        const notificationBtn = document.getElementById('notificationBtn');
+        const notificationPopup = document.getElementById('notificationPopup');
+        const notificationClose = document.getElementById('notificationClose');
+
+        notificationBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            notificationPopup.classList.toggle('show');
+            accountMenu.classList.remove('show');
+        });
+
+        notificationClose.addEventListener('click', function(e) {
+            e.stopPropagation();
+            notificationPopup.classList.remove('show');
+        });
+
+        // Close notification when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!notificationPopup.contains(e.target) && e.target !== notificationBtn) {
+                notificationPopup.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - The Market</title>
+    <link rel="stylesheet" href="gros.css">
+    <link rel="stylesheet" href="checkout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="./images/Group%20452.png" alt="Logo">
+                <span>The Market</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search product category">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-icons">
+                <div class="profile-dropdown">
+                    <img src="./images/istockphoto-1015771620-612x612.png" alt="Profile" class="profile-img" id="profileBtn">
+                    <div class="account-menu" id="accountMenu">
+                        <h4>My Accounts</h4>
+                        <ul>
+                            <li><a href="my-account.html">Personal Information</a></li>
+                            <li><a href="my-order.html">My order</a></li>
+                            <li><a href="tracking-order.html">Tracking order</a></li>
+                            <li><a href="password-manager.html">Password Manager</a></li>
+                            <li><a href="logout.html">Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="#" class="icon-btn"><i class="far fa-heart"></i></a>
+                <a href="cart.html" class="icon-btn"><i class="fas fa-shopping-cart"></i></a>
+                <div class="notification-dropdown">
+                    <a href="#" class="icon-btn" id="notificationBtn"><i class="far fa-bell"></i></a>
+                    <div class="notification-popup" id="notificationPopup">
+                        <button class="notification-close" id="notificationClose">&times;</button>
+                        <div class="notification-header">
+                            <h4>Order Updates</h4>
+                        </div>
+                        <ul class="notification-list">
+                            <li>"Your order has been placed successfully! We'll notify you once it's out for delivery."</li>
+                            <li>"Good news! Your groceries are on the way. Track your delivery in real time."</li>
+                            <li>"Your order has been delivered. Thank you for shopping with us!"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shopping.html">Shopping</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="about.html">About us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Progress Steps -->
+    <section class="checkout-progress">
+        <div class="progress-container">
+            <div class="progress-step active">
+                <span class="step-dot"></span>
+                <span class="step-label">Product card</span>
+            </div>
+            <div class="progress-step active">
+                <span class="step-dot"></span>
+                <span class="step-label">Check out page</span>
+            </div>
+            <div class="progress-step active">
+                <span class="step-dot"></span>
+                <span class="step-label">Payment page</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="checkout-page">
+        <div class="checkout-container">
+            <!-- Billing Details Form -->
+            <div class="billing-details">
+                <h2>Billing Details</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name*</label>
+                        <input type="text" placeholder="Ex.John">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name*</label>
+                        <input type="text" placeholder="Ex.Doe">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Country*</label>
+                    <select>
+                        <option>Select Country</option>
+                        <option>India</option>
+                        <option>USA</option>
+                        <option>UK</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Street Address*</label>
+                    <input type="text" placeholder="Enter Street Address">
+                </div>
+
+                <div class="form-group">
+                    <label>City*</label>
+                    <select>
+                        <option>Select City</option>
+                        <option>Mumbai</option>
+                        <option>Delhi</option>
+                        <option>Bangalore</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>State*</label>
+                    <select>
+                        <option>Select State</option>
+                        <option>Maharashtra</option>
+                        <option>Karnataka</option>
+                        <option>Tamil Nadu</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Zip Code*</label>
+                    <select>
+                        <option>Select Zipcode</option>
+                        <option>400001</option>
+                        <option>400002</option>
+                        <option>400003</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone*</label>
+                    <input type="tel" placeholder="Enter Phone number">
+                </div>
+
+                <div class="form-group">
+                    <label>E-Mail*</label>
+                    <input type="email" placeholder="Enter E-mail Id">
+                </div>
+
+                <div class="delivery-address">
+                    <label>Delivery Address</label>
+                    <div class="address-options">
+                        <label class="radio-option">
+                            <input type="radio" name="delivery" value="different">
+                            <span class="radio-circle"></span>
+                            <span>Use a different billing address</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="delivery" value="same" checked>
+                            <span class="radio-circle"></span>
+                            <span>Same as shipping address</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-details">
+                    <div class="summary-row">
+                        <span>Items</span>
+                        <span>3</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span>$.348</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span>Rs.00.0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Taxes</span>
+                        <span>Rs.00.0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Coupen Discount</span>
+                        <span>$.100</span>
+                    </div>
+                </div>
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span>$.248</span>
+                </div>
+                <a href="payment.html"><button class="proceed-btn">Proceed to Payment</button></a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col footer-brand">
+                <div class="footer-logo">
+                    <img src="./images/Group%20452.png" alt="Logo">
+                    <span>The Market</span>
+                </div>
+                <p>Follow Us On :</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>company</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Career</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer service</h4>
+                <ul>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Track your order</a></li>
+                    <li><a href="#">Return</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Our information</h4>
+                <ul>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">User terms&Conditions</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact info</h4>
+                <ul>
+                    <li>123-456-789</li>
+                    <li>example@gmail.com</li>
+                    <li>72,north street</li>
+                    <li>Mumbai-001</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 My market. All rights reserved.</p>
+            <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Profile dropdown toggle
+        const profileBtn = document.getElementById('profileBtn');
+        const accountMenu = document.getElementById('accountMenu');
+
+        profileBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            accountMenu.classList.toggle('show');
+            notificationPopup.classList.remove('show');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!accountMenu.contains(e.target) && e.target !== profileBtn) {
+                accountMenu.classList.remove('show');
+            }
+        });
+
+        // Notification popup toggle
+        const notificationBtn = document.getElementById('notificationBtn');
+        const notificationPopup = document.getElementById('notificationPopup');
+        const notificationClose = document.getElementById('notificationClose');
+
+        notificationBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            notificationPopup.classList.toggle('show');
+            accountMenu.classList.remove('show');
+        });
+
+        notificationClose.addEventListener('click', function(e) {
+            e.stopPropagation();
+            notificationPopup.classList.remove('show');
+        });
+
+        // Close notification when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!notificationPopup.contains(e.target) && e.target !== notificationBtn) {
+                notificationPopup.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>

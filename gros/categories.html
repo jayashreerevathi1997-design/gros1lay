@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - The Market</title>
+    <link rel="stylesheet" href="gros.css">
+    <link rel="stylesheet" href="categories.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="./images/Group%20452.png" alt="Logo">
+                <span>The Market</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search product category">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-icons">
+                <div class="profile-dropdown">
+                    <img src="./images/istockphoto-1015771620-612x612.png" alt="Profile" class="profile-img" id="profileBtn">
+                    <div class="account-menu" id="accountMenu">
+                        <h4>My Accounts</h4>
+                        <ul>
+                            <li><a href="my-account.html">Personal Information</a></li>
+                            <li><a href="my-order.html">My order</a></li>
+                            <li><a href="tracking-order.html">Tracking order</a></li>
+                            <li><a href="password-manager.html">Password Manager</a></li>
+                            <li><a href="logout.html">Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="#" class="icon-btn"><i class="far fa-heart"></i></a>
+                <a href="cart.html" class="icon-btn"><i class="fas fa-shopping-cart"></i></a>
+                <div class="notification-dropdown">
+                    <a href="#" class="icon-btn" id="notificationBtn"><i class="far fa-bell"></i></a>
+                    <div class="notification-popup" id="notificationPopup">
+                        <button class="notification-close" id="notificationClose">&times;</button>
+                        <div class="notification-header">
+                            <h4>Order Updates</h4>
+                        </div>
+                        <ul class="notification-list">
+                            <li>"Your order has been placed successfully! We'll notify you once it's out for delivery."</li>
+                            <li>"Good news! Your groceries are on the way. Track your delivery in real time."</li>
+                            <li>"Your order has been delivered. Thank you for shopping with us!"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shopping.html">Shopping</a></li>
+                <li><a href="categories.html" class="active">Categories</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="about.html">About us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="categories-page">
+        <!-- Sidebar Filter -->
+        <aside class="filter-sidebar">
+            <div class="filter-header">
+                <h3>Filter <i class="fas fa-chevron-down"></i></h3>
+            </div>
+            <div class="filter-image">
+                <img src="./images/young-woman-buys-groceries-supermarket-with-phone-her-hands%20(3).png" alt="Shopping">
+            </div>
+        </aside>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <h2 class="section-title">Categories</h2>
+
+            <div class="products-grid-cat">
+                <!-- Product Card 1 - Aashirvaad Atta -->
+                <div class="product-card-cat">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/29.png" alt="Aashirvaad Atta">
+                    <div class="product-info-cat">
+                        <div class="product-header">
+                            <span class="category-label">Grocery</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Ashirvaad Attaa</p>
+                        <span class="weight">1g</span>
+                        <div class="price-row">
+                            <span class="price">$200</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 - Cabbage -->
+                <div class="product-card-cat">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/cabbage.png" alt="Cabbage">
+                    <div class="product-info-cat">
+                        <div class="product-header">
+                            <span class="category-label">Vegetables</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Cabbage</p>
+                        <span class="weight">750g</span>
+                        <div class="price-row">
+                            <span class="price">$134</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 - Fortune Besan -->
+                <div class="product-card-cat">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/Fortune-Besan.png" alt="Fortune Besan">
+                    <div class="product-info-cat">
+                        <div class="product-header">
+                            <span class="category-label">Grocery</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Fotune-oil</p>
+                        <span class="weight">250g</span>
+                        <div class="price-row">
+                            <span class="price">$304</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 - Banana -->
+                <div class="product-card-cat">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/banana.png" alt="Banana">
+                    <div class="product-info-cat">
+                        <div class="product-header">
+                            <span class="category-label">Fruits</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Bannana</p>
+                        <span class="weight">500g</span>
+                        <div class="price-row">
+                            <span class="price">$14</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 - Chocolate Box -->
+                <div class="product-card-cat">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/choc.png" alt="Chocolate Box">
+                    <div class="product-info-cat">
+                        <div class="product-header">
+                            <span class="category-label">Snacks & Sweets</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Box of Chocolate</p>
+                        <span class="weight">750g</span>
+                        <div class="price-row">
+                            <span class="price">$234</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 - Red Onion -->
+                <div class="product-card-cat">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/istockphoto-177385867-612x612-removebg-preview.png" alt="Red Onion">
+                    <div class="product-info-cat">
+                        <div class="product-header">
+                            <span class="category-label">vegetable</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Red Onion</p>
+                        <span class="weight">750g</span>
+                        <div class="price-row">
+                            <span class="price">$114</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 7 - Red Onion 2 -->
+                <div class="product-card-cat">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/istockphoto-177385867-612x612-removebg-preview-1.png" alt="Red Onion">
+                    <div class="product-info-cat">
+                        <div class="product-header">
+                            <span class="category-label">Vegetables</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Red onion</p>
+                        <span class="weight">750g</span>
+                        <div class="price-row">
+                            <span class="price">$114</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 8 - Rice Flour -->
+                <div class="product-card-cat">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/Double-Horse-Puttupodi-White.png" alt="Rice Flour">
+                    <div class="product-info-cat">
+                        <div class="product-header">
+                            <span class="category-label">Grocery</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Rice Flour</p>
+                        <span class="weight">500g</span>
+                        <div class="price-row">
+                            <span class="price">$332</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 9 - Pomegranate -->
+                <div class="product-card-cat">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/redd.png" alt="Pomegranate">
+                    <div class="product-info-cat">
+                        <div class="product-header">
+                            <span class="category-label">Fruits</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Pomegranate</p>
+                        <span class="weight">1kg</span>
+                        <div class="price-row">
+                            <span class="price">$144</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer cat-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="./images/Group%20452.png" alt="Logo">
+                    <span>The Market</span>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="#">Who We Are</a></li>
+                    <li><a href="#">Our Mission</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">Success</a></li>
+                    <li><a href="#">Courses</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Browse</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Feature</h4>
+                <ul>
+                    <li><a href="#">Designs</a></li>
+                    <li><a href="#">Full Stack</a></li>
+                    <li><a href="#">web app</a></li>
+                    <li><a href="#">Marketing</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact & Social</h4>
+                <ul>
+                    <li>123 saik Street, Chennai, TN</li>
+                    <li>+91-7867980-688</li>
+                    <li>learn@creativelearn.com</li>
+                </ul>
+            </div>
+            <div class="footer-col footer-right">
+                <div class="footer-logo">
+                    <img src="./images/Group%20452.png" alt="Logo">
+                    <span>The Market</span>
+                </div>
+                <p>Follow Us On :</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Creative learns. All rights reserved.</p>
+            <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Make first row (3 cards) clickable to product detail page
+        const productCards = document.querySelectorAll('.product-card-cat');
+        productCards.forEach((card, index) => {
+            if (index < 3) {
+                card.style.cursor = 'pointer';
+                card.addEventListener('click', function(e) {
+                    // Don't navigate if clicking on Add button or wishlist
+                    if (!e.target.closest('.add-btn') && !e.target.closest('.wishlist')) {
+                        window.location.href = 'product-detail.html';
+                    }
+                });
+            }
+        });
+
+        // Add to cart functionality
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                window.location.href = 'cart.html';
+            });
+        });
+
+        // Wishlist toggle
+        document.querySelectorAll('.wishlist').forEach(wishlist => {
+            wishlist.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const icon = this.querySelector('i');
+                this.classList.toggle('active');
+                if (this.classList.contains('active')) {
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                    icon.style.color = '#e74c3c';
+                } else {
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                    icon.style.color = '';
+                }
+            });
+        });
+
+        // Profile dropdown toggle
+        const profileBtn = document.getElementById('profileBtn');
+        const accountMenu = document.getElementById('accountMenu');
+
+        profileBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            accountMenu.classList.toggle('show');
+            notificationPopup.classList.remove('show');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!accountMenu.contains(e.target) && e.target !== profileBtn) {
+                accountMenu.classList.remove('show');
+            }
+        });
+
+        // Notification popup toggle
+        const notificationBtn = document.getElementById('notificationBtn');
+        const notificationPopup = document.getElementById('notificationPopup');
+        const notificationClose = document.getElementById('notificationClose');
+
+        notificationBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            notificationPopup.classList.toggle('show');
+            accountMenu.classList.remove('show');
+        });
+
+        notificationClose.addEventListener('click', function(e) {
+            e.stopPropagation();
+            notificationPopup.classList.remove('show');
+        });
+
+        // Close notification when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!notificationPopup.contains(e.target) && e.target !== notificationBtn) {
+                notificationPopup.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>

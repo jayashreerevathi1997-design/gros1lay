@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashirvaad Attaa - The Market</title>
+    <link rel="stylesheet" href="gros.css">
+    <link rel="stylesheet" href="product-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="./images/Group%20452.png" alt="Logo">
+                <span>The Market</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search product category">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-icons">
+                <div class="profile-dropdown">
+                    <img src="./images/istockphoto-1015771620-612x612.png" alt="Profile" class="profile-img" id="profileBtn">
+                    <div class="account-menu" id="accountMenu">
+                        <h4>My Accounts</h4>
+                        <ul>
+                            <li><a href="my-account.html">Personal Information</a></li>
+                            <li><a href="my-order.html">My order</a></li>
+                            <li><a href="tracking-order.html">Tracking order</a></li>
+                            <li><a href="password-manager.html">Password Manager</a></li>
+                            <li><a href="logout.html">Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="#" class="icon-btn"><i class="far fa-heart"></i></a>
+                <a href="cart.html" class="icon-btn"><i class="fas fa-shopping-cart"></i></a>
+                <div class="notification-dropdown">
+                    <a href="#" class="icon-btn" id="notificationBtn"><i class="far fa-bell"></i></a>
+                    <div class="notification-popup" id="notificationPopup">
+                        <button class="notification-close" id="notificationClose">&times;</button>
+                        <div class="notification-header">
+                            <h4>Order Updates</h4>
+                        </div>
+                        <ul class="notification-list">
+                            <li>"Your order has been placed successfully! We'll notify you once it's out for delivery."</li>
+                            <li>"Good news! Your groceries are on the way. Track your delivery in real time."</li>
+                            <li>"Your order has been delivered. Thank you for shopping with us!"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shopping.html">Shopping</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="about.html">About us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="product-detail-page">
+        <!-- Product Detail Section -->
+        <section class="product-detail">
+            <div class="product-image-section">
+                <img src="./images/bhgu.png" alt="Ashirvaad Attaa" class="main-product-image">
+                <div class="product-image-info">
+                    <h3 class="product-title">Ashirvaad Attaa</h3>
+                    <span class="product-discount">25%Off</span>
+                </div>
+                <div class="product-price-rating">
+                    <span class="product-price">$.200</span>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-info-section">
+                <h1 class="product-name">Asirvaad Attaa</h1>
+                <h2 class="product-tagline">Freshness & Quality Focus</h2>
+
+                <p class="product-description">
+                    Made from the finest wheat grains, Aashirvaad Atta brings you soft, fluffy rotis packed with natural goodness and taste.
+                </p>
+
+                <p class="product-description">
+                    Trusted by millions of Indian households, Aashirvaad Atta delivers the authentic taste of home with every meal
+                </p>
+
+                <p class="product-description">
+                    Rich in fiber and essential nutrients, Aashirvaad Atta helps you and your family stay healthy and energized every day
+                </p>
+
+                <div class="product-actions">
+                    <a href="checkout.html"><button class="checkout-btn">Checkout</button></a>
+                    <button class="addcart-btn">Addcart+</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Similar Products Section -->
+        <section class="similar-products">
+            <h2 class="section-title">Similar Products</h2>
+
+            <div class="similar-products-grid">
+                <!-- Similar Product 1 -->
+                <div class="similar-product-card">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/Farmley-Premium-Omani-Fard-Dates.png" alt="Almond">
+                    <div class="similar-product-info">
+                        <div class="product-header">
+                            <span class="category-label">Grocery</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Almond</p>
+                        <span class="weight">750g</span>
+                        <div class="price-row">
+                            <span class="price">$134</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Similar Product 2 -->
+                <div class="similar-product-card">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/Double-Horse-Puttupodi-White.png" alt="Sugar">
+                    <div class="similar-product-info">
+                        <div class="product-header">
+                            <span class="category-label">Grocery</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Sugar</p>
+                        <span class="weight">1kg</span>
+                        <div class="price-row">
+                            <span class="price">$50</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Similar Product 3 -->
+                <div class="similar-product-card">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/Fortune-Besan.png" alt="Ragi Flour">
+                    <div class="similar-product-info">
+                        <div class="product-header">
+                            <span class="category-label">Grocery</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Ragi Flour</p>
+                        <span class="weight">250g</span>
+                        <div class="price-row">
+                            <span class="price">$320</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Similar Product 4 -->
+                <div class="similar-product-card">
+                    <span class="discount-badge">20% off</span>
+                    <span class="wishlist"><i class="far fa-heart"></i></span>
+                    <img src="./images/29.png" alt="Ashirvaad Attaa">
+                    <div class="similar-product-info">
+                        <div class="product-header">
+                            <span class="category-label">Grocery</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <p class="product-name">Ashirvaad Attaa</p>
+                        <span class="weight">1g</span>
+                        <div class="price-row">
+                            <span class="price">$200</span>
+                            <button class="add-btn">Add <i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer detail-footer">
+        <div class="footer-container">
+            <div class="footer-col footer-brand">
+                <div class="footer-logo">
+                    <img src="./images/Group%20452.png" alt="Logo">
+                    <span>The Market</span>
+                </div>
+                <p>Follow Us On :</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <div class="footer-support-img">
+                    <img src="./images/istockphoto-927771720-612x612.png" alt="Customer Support">
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>company</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Career</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer service</h4>
+                <ul>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Track your order</a></li>
+                    <li><a href="#">Return</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Our information</h4>
+                <ul>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">User terms&Conditions</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact info</h4>
+                <ul>
+                    <li>123-456-789</li>
+                    <li>example@gmail.com</li>
+                    <li>72,north street</li>
+                    <li>Mumbai-001</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 My market. All rights reserved.</p>
+            <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Wishlist heart toggle functionality
+        document.querySelectorAll('.wishlist').forEach(wishlist => {
+            wishlist.addEventListener('click', function() {
+                const icon = this.querySelector('i');
+                this.classList.toggle('active');
+
+                if (this.classList.contains('active')) {
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                    icon.style.color = '#e74c3c';
+                } else {
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                    icon.style.color = '';
+                }
+            });
+        });
+
+        // Add to cart functionality
+        document.querySelector('.addcart-btn').addEventListener('click', function() {
+            window.location.href = 'cart.html';
+        });
+
+        // Similar products add buttons
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                window.location.href = 'cart.html';
+            });
+        });
+
+        // Profile dropdown toggle
+        const profileBtn = document.getElementById('profileBtn');
+        const accountMenu = document.getElementById('accountMenu');
+
+        profileBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            accountMenu.classList.toggle('show');
+            notificationPopup.classList.remove('show');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!accountMenu.contains(e.target) && e.target !== profileBtn) {
+                accountMenu.classList.remove('show');
+            }
+        });
+
+        // Notification popup toggle
+        const notificationBtn = document.getElementById('notificationBtn');
+        const notificationPopup = document.getElementById('notificationPopup');
+        const notificationClose = document.getElementById('notificationClose');
+
+        notificationBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            notificationPopup.classList.toggle('show');
+            accountMenu.classList.remove('show');
+        });
+
+        notificationClose.addEventListener('click', function(e) {
+            e.stopPropagation();
+            notificationPopup.classList.remove('show');
+        });
+
+        // Close notification when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!notificationPopup.contains(e.target) && e.target !== notificationBtn) {
+                notificationPopup.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>

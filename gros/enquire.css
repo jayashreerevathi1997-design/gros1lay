@@ -1,0 +1,268 @@
+/* Enquire Page Styles */
+
+/* Header Icons */
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-icons .profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.header-icons .icon-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--black);
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+.header-icons .icon-btn:hover {
+    color: var(--primary-green);
+}
+
+/* Green Bar */
+.green-bar {
+    background-color: var(--primary-green);
+    height: 60px;
+    width: 100%;
+}
+
+/* Main Enquire Page Layout */
+.enquire-page {
+    display: flex;
+    min-height: calc(100vh - 200px);
+}
+
+/* Form Section */
+.form-section {
+    width: 50%;
+    padding: 30px 40px;
+    background-color: var(--primary-green);
+    display: flex;
+    align-items: center;
+}
+
+.enquire-form {
+    width: 100%;
+    max-width: 480px;
+}
+
+.form-row {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 18px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-group.full-width {
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--black);
+    border-radius: 6px;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.95rem;
+    color: var(--black);
+    background-color: var(--white);
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--black);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #999;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.submit-btn {
+    background-color: var(--white);
+    color: var(--primary-green);
+    border: none;
+    padding: 10px 35px;
+    border-radius: 25px;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 5px;
+}
+
+.submit-btn:hover {
+    background-color: var(--primary-orange);
+    color: var(--white);
+}
+
+/* Image Section */
+.image-section {
+    width: 50%;
+    background-color: #f5f5f5;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.image-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Footer Modifications for Enquire Page */
+.enquire-footer {
+    background-color: var(--primary-orange);
+}
+
+.enquire-footer .footer-container {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.enquire-footer .footer-col h4 {
+    color: var(--white);
+}
+
+.enquire-footer .footer-col ul li a,
+.enquire-footer .footer-col ul li {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.enquire-footer .footer-col ul li a:hover {
+    color: var(--white);
+}
+
+.enquire-footer .footer-logo span {
+    color: var(--white);
+}
+
+.enquire-footer .footer-brand p {
+    color: var(--white);
+}
+
+.enquire-footer .social-icons a {
+    background-color: var(--white);
+    color: var(--primary-orange);
+}
+
+.enquire-footer .social-icons a:hover {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+.enquire-footer .footer-bottom p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.enquire-footer .footer-bottom a {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.enquire-footer .footer-bottom a:hover {
+    color: var(--white);
+}
+
+/* Footer brand with customer support image */
+.footer-brand {
+    position: relative;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .enquire-page {
+        flex-direction: column;
+    }
+
+    .form-section {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .enquire-form {
+        max-width: 100%;
+    }
+
+    .image-section {
+        width: 100%;
+        height: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-icons {
+        gap: 10px;
+    }
+
+    .header-icons .profile-img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .header-icons .icon-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+
+    .form-section {
+        padding: 25px 20px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    .image-section {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-section {
+        padding: 20px 15px;
+    }
+
+    .submit-btn {
+        width: 100%;
+    }
+}
